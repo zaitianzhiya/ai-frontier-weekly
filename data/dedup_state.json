@@ -2284,6 +2284,201 @@
       "first_seen_week": "2026-W48",
       "last_seen_week": "2026-W48",
       "title": "Baseten Releases bison-1 and groundhog-1, Two Gemma 4 Decision Models"
+    },
+    "evt:7b6d2f395ba1": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "OpenAI sets retirement date for GPT-5.6 — popular chat model heads for graveyard during GPT-6.2 rollout as users say 'this is painful'"
+    },
+    "evt:283ceb92da13": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic, OpenAI have AI models some staff see too unsafe to release: report"
+    },
+    "evt:86651bdbcd25": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic and OpenAI Staff Question Releasing Advanced AI Models"
+    },
+    "evt:16b8b9f7afc0": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Pace the frontier, part 2: Anthropic CEO says no one should trust big tech in AI slow-down sequel"
+    },
+    "evt:7c275c426f63": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic is building more of its own software. Why that matters for software stocks."
+    },
+    "evt:150c18c84390": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Claude Accused of Secretly Sabotaging Users' Code; One User Says AI Changed His Home Security System"
+    },
+    "evt:ab47bd89e17f": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Google DeepMind’s Chief Credits “Recursive Self-Improvement” for Gemini’s Leap. Alphabet Is at Its Lowest P/E Ever"
+    },
+    "evt:111ff3113a92": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Compare replies from ChatGPT, Gemini, and more with this $54.97 ChatPlayground Cyber Monday offer"
+    },
+    "evt:b4ea61acb6c5": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Grok AI Predicts XRP's Price for the End of 2028"
+    },
+    "evt:6ff1bb7d8883": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8"
+    },
+    "evt:8ebc687efa9c": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Open-weight models improve 52% as fast at fixed perplexity"
+    },
+    "evt:8b865ec7e92d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself"
+    },
+    "evt:0ffe4bd67999": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "「AIが次のAIを開発する」時代に歯止めを、Anthropicが学習延期と政府による停止権限を提案"
+    },
+    "evt:1fe2673796d0": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "A Congressional Joint Select Committee on AI Is the Best Chance for Action To Address the Danger of Automated AI R&D"
+    },
+    "evt:86455c8e907c": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Scanner launches anomaly detection of threats across log analysis at scale -..."
+    },
+    "evt:cd5624ac1064": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Aurora Mobile’s MoonFox Data Launches China AI Usage Index Tracking 14 Artificia..."
+    },
+    "evt:c6afcf703c6b": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Barmeter Technologies Issues Statement on Rajesh Babu Kodali’s Research on Healt..."
+    },
+    "evt:caaefe1bb2ac": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Spesi 2.746 miliardi di dollari in AI nel 2026, ma solo il 6% delle aziende li vede nel margine: il paradosso dell'Agent Tax"
+    },
+    "evt:1163aaef0f16": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Russia catching up with US China in AI race"
+    },
+    "evt:bcacf3c9eb14": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Mark Cuban says someone else could take your job if you don't do this"
+    },
+    "evt:323f5563dd9d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures"
+    },
+    "evt:d9047f16519d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Wait, Which Look Should Multimodal Reasoning Models Believe?"
+    },
+    "evt:904cf64eed12": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "One Model, Two Modes: Joint Safety Alignment for Hybrid-Thinking Vision-Language Models"
+    },
+    "evt:dcbb38918a28": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking"
+    },
+    "evt:d161d0689a80": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Iris Content Guard: Conversation Review at Scale"
+    },
+    "evt:f9294618c278": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "AI is collapsing centuries of math and science research into days — is The Singu..."
+    },
+    "evt:54ace1427dfb": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic Lattice ‘Breakthrough’ Report, But Many Rumors ‘Wrong’: Hodler’s Diges..."
+    },
+    "evt:06f48fe56b2d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Samsung researchers have solved the key hurdles holding back practical AR..."
+    },
+    "evt:18f08850b179": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Users Spent More On Google Models Than Anthropic Models On OpenRouter For First Time In 2026"
+    },
+    "evt:eaf6d19fb207": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Interim results for the six-months to 31 August 2026"
+    },
+    "evt:e7973532cb95": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Singapore, Stanford, MIT Cryptographers Form Review Group as AI RSA-2048 Rumours Flood Social Media"
+    },
+    "evt:2e4cde96ec3f": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Fears Are Growing AI Could Break Widely Used Encryption—Here’s What To Know"
+    },
+    "evt:a4cd0f2243cd": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI"
+    },
+    "evt:fd353fca9dee": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Famed AI Researcher Compares Today's Models to Human 4-Year-Olds, Claims We'll Never Reach AGI on Text Alone"
+    },
+    "evt:709d5e793983": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "UK online safety debate turns to who enforces age restrictions"
+    },
+    "evt:01fb6aedb7c3": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Iran threatens to turn America’s AI boom into an economic nightmare. Can it do it?"
+    },
+    "evt:9efa16b5949f": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "What Is \"MAGI-2,\" the Model That Generates 30-Second Video and Audio at Once? The Power of 480 Billion Parameters and 3 Things to Check Before Using It | AI & Security ..."
+    },
+    "evt:d68cf81f74c8": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Ant Group's LingBot-Map 2.0 claims 85% less robot mapping drift, but license bars commercial use"
+    },
+    "evt:87c1fbd6b9bb": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Mistral Multimodal Embed Brings 1.24B Parameters to Media Search"
     }
   }
 }

@@ -2479,6 +2479,231 @@
       "first_seen_week": "2026-W49",
       "last_seen_week": "2026-W49",
       "title": "Mistral Multimodal Embed Brings 1.24B Parameters to Media Search"
+    },
+    "evt:1745f9ddb254": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "AI Model Risk Management Market"
+    },
+    "evt:3adc418c69bd": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Jonathan Reynolds rules out a UK AI law over fears of losing frontier models"
+    },
+    "evt:9a3c435d0c57": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Anthropic’s Models Silently Override Lawful User Instructions Far More Than Other Models, Finds Paper"
+    },
+    "evt:c2d0f00e0c7b": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "[Op-Ed] Paul Soliman: RSA, Lattice Cryptography Breakthroughs and Why Bitcoin Is Not Affected"
+    },
+    "evt:fa2146914988": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "[Domestic LLM] Fujitsu's \"PHOTON 35B A3B\" outperforms Gemma 4! Explaining the new structure and the \"behind the numbers\""
+    },
+    "evt:9ece0ea3b884": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Open-weight AI models cost 87% less as enterprises diversify their AI stack"
+    },
+    "evt:2c1f4a56f445": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Hospital-run AI rivals cloud models in flagging urgent portal messages"
+    },
+    "evt:9692b657de43": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Meta’s Muse AI Agent Is Now Available on the iPhone App Store in the EU"
+    },
+    "evt:9f498cf0a1d1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Meta Makes Muse AI Agent Available Across the European Union"
+    },
+    "evt:9eaac18a19a8": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Elon Musk Claims AI Has Entered Recursive Self-Improvement, Grok Exclusively Uses X Data"
+    },
+    "evt:f0ae9932ef6e": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Wall Street Breakfast Podcast: AI Threat Forces Encryption Rethink"
+    },
+    "evt:23dc833f9d48": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin"
+    },
+    "evt:beb7cf880582": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "How many 'hours of work' can you entrust to an AI agent? How to correctly interpret the '40 hours' shown by METR's latest measurements"
+    },
+    "evt:3218c25c3838": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Anthropic and OpenAI Face Growing Government Intervention Over AI Security Risks"
+    },
+    "evt:a6598d87f505": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "AI Startups in 2027: Tiny Teams Will Build Bigger Businesses and Hit New Limits"
+    },
+    "evt:4e2b7389f221": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Alamos Gold Inc - Class A"
+    },
+    "evt:93d1b37ed1e1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Artificial Analysis Launches Tokedex for Benchmark-Based AI Routing"
+    },
+    "evt:fab97fb5fad1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "NAVER (NHNCF) 14-Day RSI (14-Day Relative Strength Index)"
+    },
+    "evt:43137614b6da": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Warren Buffett: Why Index Funds Outperform Stock Picking for Most Investors"
+    },
+    "evt:c72802424994": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "10 Best Universities to Study AI in the World in 2027: MIT Tops Global List as Singapore and China Close In"
+    },
+    "evt:8642e35cfdfb": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces"
+    },
+    "evt:9cd65cc222c1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones"
+    },
+    "evt:22a858a70b68": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Judging chains of thought before they end"
+    },
+    "evt:6725a7121e4f": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B"
+    },
+    "evt:797907a2ab1c": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning"
+    },
+    "evt:4861ad939b49": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "From Florida-Funded Research to FDA Recognition: Rethinking the Science of Cancer Treatment"
+    },
+    "evt:66cafe58cfd0": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "This AI system could speed up medicine, energy and security research"
+    },
+    "evt:618aa7e6b611": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The latest from Moneyweb"
+    },
+    "evt:5078067191b3": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate"
+    },
+    "evt:4439f6749e25": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away"
+    },
+    "evt:bfe02a20fb12": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan"
+    },
+    "evt:62d63d63e5ca": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Sam Altman says the 'AI Singularity' Is near— What it means for you"
+    },
+    "evt:4b15a4f5b8f6": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Humanity Is 'On The Eve Of The Singularity', Altman Predicts. He Backs Limits On..."
+    },
+    "evt:69bd122c5faa": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "LG’s 2027 TVs may get even more AI, whether you asked for it or not"
+    },
+    "evt:7b725d0cff74": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling rob..."
+    },
+    "evt:a3eb193e8ceb": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom |..."
+    },
+    "evt:916665455cec": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching..."
+    },
+    "evt:9d79a11ec39d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "open-source-ai"
+    },
+    "evt:2be4c9a7b53d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "It's absurd that Ultraman's personal Agent has taken the initiative to set new world records in mathematics."
+    },
+    "evt:04a39b1d7fa7": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Former cybercriminal reveals how AI has made hacker attacks cheaper and how businesses can protect themselves"
+    },
+    "evt:5271ccfd9c45": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Hackers could steal your data and unlock it years later - unless a Y2K-style..."
+    },
+    "evt:21e2464e72c0": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Data leak forces Bain-backed WHI Holdings to call off Japan's biggest IPO of 2026"
+    },
+    "evt:8a35dbe9d4f4": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Amazon's Ergo: an Open-weights Coding Model Built for Agentic AI"
+    },
+    "evt:57b4f52e40b3": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Vidu releases S3 video models, but the US needs written permission"
+    },
+    "evt:4b11a65c2d00": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Cohere launches Transcribe 2 and a Nano model small enough for your laptop"
     }
   }
 }

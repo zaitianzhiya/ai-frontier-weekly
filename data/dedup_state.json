@@ -462,7 +462,7 @@
     },
     "evt:c827eaf3cb70": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W51",
       "title": "Artificial Intelligence"
     },
     "evt:db318a81c126": {
@@ -962,7 +962,7 @@
     },
     "evt:993bad0842a6": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W47",
+      "last_seen_week": "2026-W51",
       "title": "Hugging Face Hack: Lessons for Cyber Defenders"
     },
     "evt:7107a4130ad5": {
@@ -1592,7 +1592,7 @@
     },
     "evt:b407e06ee93e": {
       "first_seen_week": "2026-W45",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W51",
       "title": "Bloom Energy Corporation (BE)"
     },
     "evt:be42d69de775": {
@@ -2704,6 +2704,201 @@
       "first_seen_week": "2026-W50",
       "last_seen_week": "2026-W50",
       "title": "Cohere launches Transcribe 2 and a Nano model small enough for your laptop"
+    },
+    "evt:8c7fefc38d7f": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model"
+    },
+    "evt:834871f74570": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac"
+    },
+    "evt:c6c3e047e424": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "OpenAI just released a bunch of new math solutions"
+    },
+    "evt:c2f7d0221562": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Anthropic vs. OpenAI: Which actually takes AI safety more seriously?"
+    },
+    "evt:48dc4100baf7": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Anthropic CEO Dario Amodei addresses the potential dangers of artificial intelligence as journalist Ross Douthat questions whether the AI industry is committing 'a kind of ..."
+    },
+    "evt:42fc1010c4b3": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Take-Two Interactive (TTWO) Gets Hammered on Wall Street. This AI Model Has Investors Worried"
+    },
+    "evt:1ae6a6a75baa": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "USA Rare Earth (USAR) Faces a Critical Moment on This New Multi-Million Dollar Move"
+    },
+    "evt:b0b5909d4dd1": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "\"Election cycles will come and go. I do not underwrite political calendars. I underwrite founders.\""
+    },
+    "evt:5c799f0cf48a": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Meta Is Losing AI Talent “Like Crazy” per Top VC. That’s Great News for Alphabet"
+    },
+    "evt:c394283691b5": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won’t Settl..."
+    },
+    "evt:c731153fb92e": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "New York Times Sues Elon Musk’s Grok AI Company for Copyright Infringement"
+    },
+    "evt:7208ef014c2e": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does ..."
+    },
+    "evt:f2bd011f06f6": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Grok Predicts Dogecoin Bull Run: DOGE Peak at $0.32?"
+    },
+    "evt:ce4a2a32480c": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "If India plays wait-and-watch in AI, it will end up watching forever"
+    },
+    "evt:15a61c2ded67": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed"
+    },
+    "evt:27e440687e75": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "AI acceleration paradox: When tech moves faster than society"
+    },
+    "evt:416f4c850087": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Have We Reached The Singularity? Here Are 3 Tests To Tell Us"
+    },
+    "evt:f38988685b69": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "KraneShares Global Humanoid Robotics and Physical AI Index ETF (KOID)"
+    },
+    "evt:f1382eb4a9d5": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Meta launches updated small proprietary model Muse Ember 1.1, cutting per-task..."
+    },
+    "evt:9b91966f9254": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "AI 供應鏈戰略的致命隱憂（上）"
+    },
+    "evt:1634ea0bf5ca": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Fish Audio Realtime1-Mini Technical Report"
+    },
+    "evt:6567abdae2c4": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla"
+    },
+    "evt:aaed4f91c22d": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning"
+    },
+    "evt:6509d08ea512": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Do Reasoning Models Learn When to Revise, or Only How Often?"
+    },
+    "evt:7a2eda290895": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs"
+    },
+    "evt:6e540f33e25f": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "The UK land use paradox: Demanding more could mean achieving less for climate, nature and food"
+    },
+    "evt:704a9ad94ec9": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Sweater science: Teaching an old fiber new tricks"
+    },
+    "evt:85c968a24a21": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "ChatGPT登場前、何がAIの転機になったのか『MITテクノロジーレビュー[日本版]』が創刊10周年記念番組を12月15日から配信"
+    },
+    "evt:f5e774c43032": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Google strikes quantum computer deal with MIT"
+    },
+    "evt:6942821dbdbf": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways"
+    },
+    "evt:d77ab999450e": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Hyundai Motor Company President Muñoz: “Halfway Through $26 Billion in U.S. Investment” ... More Than 100 Models to Roll Out by 2030"
+    },
+    "evt:4bd5e1425426": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+    },
+    "evt:8359d5fc2342": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "La startup américaine de refroidissement des puces IA Kara boucle une levée de fonds seed de 8,2 millions de dollars."
+    },
+    "evt:9df7232c6674": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "When five AIs wake up on the internet where no humans exist......"
+    },
+    "evt:513af74f3ef5": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "This technology will not solve climate change"
+    },
+    "evt:7657ff760863": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Un jeune chercheur chinois dit avoir trouvé l'alternative à ChatGPT dont rêve Yann LeCun"
+    },
+    "evt:e044146d524e": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Reddit, Inc. (RDDT)"
+    },
+    "evt:6d938380837c": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nv..."
+    },
+    "evt:3b850a0ea0b7": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "ModelBest and OpenBMB Release MiniCPM5-15B-A2.5B, the First On-Device Model to..."
     }
   }
 }
